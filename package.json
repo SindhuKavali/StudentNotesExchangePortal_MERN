@@ -1,0 +1,14 @@
+{
+  "name": "student-notes-portal-root",
+  "version": "1.0.0",
+  "description": "Root configuration to run Client and Server concurrently",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "start": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run start --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
